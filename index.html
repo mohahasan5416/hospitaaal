@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Landing Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="img.js">
+</head>
+<body>
+
+    <header>
+        <div class="logo">REZA</div>
+
+        <nav>
+            <a href="#">Home</a>
+            <a href="from.html">Booking</a>
+            <a href="card.html">Hospital</a>
+            <a href="about.html">About Us</a>
+            <a href="register.html" class="btn">Registration</a>
+              <a href="#" class="btn">chating</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="text">
+            <h1>Reza <span>Booking</span> Service</h1>
+            <p>
+                Book your appointment easily at trusted hospitals. 
+                Fast, simple and professional medical services.
+            </p>
+            <button class="learn">Learn More</button>
+
+            
+        </div>
+     <div class="image">
+    <section class="image-cards">
+    <div class="slider">
+
+       
+
+    <img src="bookin (2).jpg" class="active">
+    <img src="bookin.jpg">
+    <img src="booking.jpg">
+
+        <div class="image">
+    <section class="image-cards">
+    <div class="slider">
+
+       
+
+
+   
+
+<script>
+     let index = 0;
+    const images = document.querySelectorAll(".slider img");
+
+    function changeImage() {
+        images[index].classList.remove("active");
+        index = (index + 1) % images.length;
+        images[index].classList.add("active");
+    }
+
+    setInterval(changeImage, 3000); // 3 seconds
+
+</script>
+
+
+
+
+
+    </div>
+
+    </div>
+</section>
+
+        </div>
+    </section>
+    <section class="cards-section">
+
+    <div class="card">
+        <img src="hospitaal.jpeg" alt="">
+        <p>Top-quality medical services with modern facilities.</p>
+    </div>
+
+    <div class="card">
+        <img src="hospit.jpg" alt="">
+        <p>Professional and experienced medical specialists.</p>
+    </div>
+
+    <div class="card">
+       <img src="hospit.jpg" alt="">
+        <h3>24/7 Service</h3>
+        <p>Always ready to support and help you anytime.</p>
+    </div>
+
+</section>
+
+<footer>
+    <div class="footer-container">
+
+        <div class="footer-section">
+            <h3>Hospital</h3>
+            <p>Fast and easy hospital booking service.  
+               Your health, our priority.</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Quick Links</h4>
+            <a href="#">Home</a>
+            <a href="#">Booking</a>
+            <a href="#">Hospital</a>
+            <a href="#">About Us</a>
+        </div>
+
+        <div class="footer-section">
+            <h4>Contact</h4>
+            <p>📍 Mogadishu, Somalia</p>
+            <p>📞 +252 612 345678</p>
+            <p>📧 info@hospital.com</p>
+        </div>
+
+        <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-icons">
+                <i>📘</i>
+                <i>🐦</i>
+                <i>📸</i>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 Hospital Booking Service | All rights reserved.
+    </div>
+</footer>
+
+</body>
+</html>

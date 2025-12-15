@@ -1,0 +1,37 @@
+.about {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 80px 70px;
+    background: #ffffff;
+}
+
+.about-left img {
+    width: 450px;
+}
+
+.about-right {
+    width: 48%;
+}
+
+.about-right h2 {
+    font-size: 40px;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+.about-right h2 span {
+    color: #00aa88;
+}
+
+.about-right p {
+    font-size: 17px;
+    color: #444;
+    margin-bottom: 15px;
+}
+
+.about-right ul li {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #003366;
+}
